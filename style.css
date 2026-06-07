@@ -118,3 +118,54 @@ button:hover {
 .card p {
   line-height: 1.8;
 }
+.project-card {
+  background-color: #0f172a;
+  padding: 20px;
+  margin-top: 20px;
+  border-left: 4px solid #38bdf8;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+}
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  header {
+    padding: 40px 20px;
+  }
+
+  header h1 {
+    font-size: 35px;
+  }
+
+  header p {
+    font-size: 18px;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  .profile-image {
+    width: 140px;
+    height: 140px;
+  }
+
+  .skills {
+    justify-content: center;
+  }
+
+}
